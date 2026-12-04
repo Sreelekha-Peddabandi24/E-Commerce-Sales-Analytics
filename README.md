@@ -17,6 +17,19 @@ The objective of this project was to analyze **E-Commerce sales data** using **M
 
 ---
 
+## 🖥️ Dashboard Preview
+
+### Page 1 – Executive Overview
+![Executive Overview](Ecommerce_Dashboard_Page1.png)
+
+### Page 2 – Sales Analysis
+![Sales Analysis](Ecommerce_Dashboard_Page2.png)
+
+### Page 3 – Products & Customers
+![Products and Customers](Ecommerce_Dashboard_Page3.png)
+
+---
+
 ## 📊 Dataset Information
 
 - **Domain:** E-Commerce Sales
